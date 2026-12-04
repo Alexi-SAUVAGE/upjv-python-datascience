@@ -19,7 +19,7 @@ Python & Data Science réalisés sur Google Colab.
 | [TD4](td04_enonce.ipynb)  | Les Fonctions et Numpy | :white_check_mark: |
 | [TD05](td05_enonce.ipynb) | Matplotlib, Dictionnaires et Pandas | :white_check_mark: |
 | [TD06](td06_enonce.ipnyb) | Logique, flux de contrôle et boucles | :white_check_mark: |
-
+| [TD07](td07_enonce.ipnyb) | Étude de cas et mini-projet 1 | :white_check_mark: |
 ## Crédits
 
 Cours de M. Guéry — Faculté d'Économie, UPJV
